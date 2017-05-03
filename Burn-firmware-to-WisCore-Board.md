@@ -1,0 +1,1 @@
+How to burn firmware to wiscore board
